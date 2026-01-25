@@ -20,7 +20,7 @@ const books = [
   {
     title: "Kecha va kunduz",
     author: "Cho'lpon",
-    image: "/books/b3.jfif",
+    image: "/books/b3.jpg",
     link: "https://anyflip.com/xbrjs/umme/basic",
   },
   {
@@ -98,7 +98,7 @@ const books = [
   {
     title: "Sho'ro",
     author: "Chingiz Aytmatov",
-    image: "/books/b16.jfif",
+    image: "/books/b16.jpg",
     link: "",
   },
 ];
