@@ -21,20 +21,24 @@ const Header = () => {
   }, []);
 
   return (
-    <header className={`bg-white sticky top-0 z-50 p-2 flex items-center transition-shadow duration-300 ${isScrolled ? "shadow-lg" : "shadow-sm"}`}>
-      <div className="container flex items-center justify-between">
+<header
+  suppressHydrationWarning
+  className={`bg-white sticky top-0 z-50 p-2 flex items-center transition-shadow duration-300 ${isScrolled ? "shadow-lg" : "shadow-sm"}`}
+>      <div className="container flex items-center justify-between">
         <h1 className="text-[26px] min-[350px]:text-[28px] md:text-[30px] lg:text-[32px] xl:text-[38px] cursor-pointer text-blue-600 font-bold">
           Андижан школы №56
         </h1>
 
-        <div className="hidden min-[768px]:flex items-center gap-4">
+        <div className="hidden lg:flex items-center gap-4">
           <Link className="text-[17px] xl:text-[18px] hover:text-gray-500" href={"/"}>Главная</Link>
           <Link className="text-[17px] xl:text-[18px] hover:text-gray-500" href={"/courses"}>Курсы</Link>
           <Link className="text-[17px] xl:text-[18px] hover:text-gray-500" href={"/about"}>О школе</Link>
+          <Link className="text-[17px] xl:text-[18px] hover:text-gray-500" href={"/brain-test"}>Тест на знание</Link>
+          <Link className="text-[17px] xl:text-[18px] hover:text-gray-500" href={"/books"}>Книги</Link>
           <Link className="text-[17px] xl:text-[18px] hover:text-gray-500" href={"/contact"}>Связаться</Link>
         </div>
 
-        <div className="flex items-center gap-2 md:hidden">
+        <div className="flex items-center gap-2 lg:hidden">
           <button className="lg:hidden" onClick={() => setMenuOpen(true)}>
             <i className="fa-solid fa-bars fa-xl"></i>
           </button>
@@ -49,6 +53,8 @@ const Header = () => {
           <Link href={"/"} className="py-1 text-blue-600" onClick={() => setMenuOpen(false)}>Главная страница</Link>
           <Link href={"/courses"} className="py-1 text-blue-600" onClick={() => setMenuOpen(false)}>Курсы</Link>
           <Link href={"/about"} className="py-1 text-blue-600" onClick={() => setMenuOpen(false)}>О школе</Link>
+          <Link href={"/brain-test"} className="py-1 text-blue-600" onClick={() => setMenuOpen(false)}>Тест на знание</Link>
+          <Link href={"/books"} className="py-1 text-blue-600" onClick={() => setMenuOpen(false)}>Книги</Link>
           <Link href={"/contact"} className="py-1 text-blue-600" onClick={() => setMenuOpen(false)}>Связаться</Link>
         </nav>
       </div>
